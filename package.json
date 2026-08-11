@@ -1,0 +1,17 @@
+{
+  "name": "bitmex",
+  "version": "1.0.0",
+  "description": "",
+  "main": "balance-check.js",
+  "scripts": {
+    "start": "node balance-check.js",
+    "balance": "node balance-check.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "ccxt": "^4.2.25",
+    "dotenv": "^17.4.2"
+  }
+}
